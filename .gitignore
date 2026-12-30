@@ -1,0 +1,6 @@
+﻿__pycache__/
+*.pyc
+.venv/
+.uv/
+shorts_tests.json
+.env
